@@ -1,0 +1,31 @@
+{
+  "firestore": {
+    "rules": "firestore.rules"
+  },
+  "storage": {
+    "rules": "storage.rules"
+  },
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "tailorhu-a1a2a",
+          "appId": "1:899051696890:android:8a3474b412c848d9f9cf43",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "tailorhu-a1a2a",
+          "configurations": {
+            "android": "1:899051696890:android:8a3474b412c848d9f9cf43",
+            "ios": "1:899051696890:ios:82f79d42a11ccdf6f9cf43",
+            "macos": "1:899051696890:ios:82f79d42a11ccdf6f9cf43",
+            "web": "1:899051696890:web:df92940b1574a3cef9cf43",
+            "windows": "1:899051696890:web:adc295c1e7560b6bf9cf43"
+          }
+        }
+      }
+    }
+  }
+}

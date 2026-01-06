@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "899051696890",
+    "project_id": "tailorhu-a1a2a",
+    "storage_bucket": "tailorhu-a1a2a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:899051696890:android:8a3474b412c848d9f9cf43",
+        "android_client_info": {
+          "package_name": "com.example.tailorhu"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBBYi2TrGqsPPpkZor4PWTRJV7mv3rn5aQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

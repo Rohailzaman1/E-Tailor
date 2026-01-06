@@ -1,0 +1,31 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // Helper function to check if user is authenticated
+    function isAuthenticated() {
+      return request.auth != null;
+    }
+    
+    // Customers collection - allow read/write for all authenticated users
+    // For development: allow all access (remove auth check for testing)
+    match /customers/{customerId} {
+      allow read, write: if true; // Change to: if isAuthenticated() for production
+    }
+    
+    // Orders collection
+    match /orders/{orderId} {
+      allow read, write: if true; // Change to: if isAuthenticated() for production
+    }
+    
+    // Measurements collection
+    match /measurements/{measurementId} {
+      allow read, write: if true; // Change to: if isAuthenticated() for production
+    }
+    
+    // Payments collection
+    match /payments/{paymentId} {
+      allow read, write: if true; // Change to: if isAuthenticated() for production
+    }
+  }
+}
+
